@@ -25,31 +25,33 @@
 
 ## 💰 Government Payments & Centrelink
 
+> ⚠️ **Note**: Amounts below are **maximum fortnightly rates** (from 20 September 2025). Actual payments depend on your income, assets, and personal circumstances. Check [myGov](https://my.gov.au) or call **13 28 61** for your specific eligibility.
+
 ### Income Support Payments
 
 | Payment | Eligibility | Amount (Fortnightly) | Key Info |
 |---------|-------------|-------------------|----------|
-| **JobSeeker Payment** | 22-Age Pension age, actively job seeking | $793.60+ | Main unemployment payment; disqualifying income limit $2,516 |
-| **Age Pension** | 67+ years old | $944.50+ (single) | Means tested; assets and income limits apply |
-| **Disability Support Pension (DSP)** | Permanent condition preventing work (2+ years) | $983.80+ | Permanent work incapacity required |
-| **Carer Payment** | Main carer of severely disabled/frail person | $983.80+ | Must be unable to work due to caring duties |
-| **Parenting Payment** | Primary carer of young children | $912.60+ | Single or partnered rates differ; children under 8 |
-| **Youth Allowance** | 16-24 years, studying/apprenticing/job seeking | $677.20+ | Various rates for dependents/independents |
-| **Austudy** | 25+, full-time student or apprentice | $677.20+ | For mature-age students |
-| **Farm Household Allowance** | Farm operators facing hardship | Case by case | Interest-free loans + supplementary support |
+| **JobSeeker Payment** | 22-Age Pension age, actively job seeking | **Single:** $793.60+<br>**Single parent:** $1,027.70+<br>**Partnered:** $726.50+ (each) | Main unemployment payment; includes Energy Supplement |
+| **Age Pension** | 67+ years old | **Single:** $1,178.70<br>**Couple:** $888.50 (each) | Means tested; includes Pension Supplement |
+| **Disability Support Pension (DSP)** | Permanent condition preventing work (2+ years) | **Single:** $1,178.70<br>**Couple:** $888.50 (each) | Permanent work incapacity required; includes Pension Supplement |
+| **Carer Payment** | Main carer of severely disabled/frail person | **Single:** $1,178.70<br>**Couple:** $888.50 (each) | Must be unable to work due to caring duties |
+| **Parenting Payment** | Primary carer of young children | **Single:** $1,039.70<br>**Partnered:** $734.40 (each) | Single parents with children under 14; partnered with children under 6 |
+| **Youth Allowance** | 16-24 years, studying/apprenticing/job seeking | **At home:** $410.30+<br>**Away from home:** $663.30+ | Rates vary by age, living situation, and independence |
+| **Austudy** | 25+, full-time student or apprentice | **Single:** $663.30<br>**With dependents:** $836.60+ | For mature-age students and apprentices |
+| **Farm Household Allowance** | Farm operators facing hardship | Case by case | Interest-free loans + income support; 4-year limit |
 
 **🔗 Access Point**: [Services Australia - Guide to Payments](https://www.servicesaustralia.gov.au/guide-to-australian-government-payments)
 
 ### Supplementary Payments (Added to Main Payment)
 
 - **Rent Assistance** - Up to $280/fortnight for eligible renters
-- **Energy Supplement** - Additional support for power/gas costs
-- **Utilities Allowance** - Help with phone and utilities
+- **Energy Supplement** - Additional support for power/gas costs (included in amounts above)
+- **Pension Supplement** - For Age Pension, DSP, Carer Payment recipients (included in amounts above)
 - **Remote Area Allowance** - Extra support in remote regions
 - **Pharmaceutical Allowance** - Support for medication costs
-- **Carer Supplement** - Annual payment for carers
+- **Carer Supplement** - Annual payment ($600) for eligible carers
 
-**Current Rates**: Updated September 2025 with 2.4% indexation increase
+**Current Rates**: From 20 September 2025 (next indexation March 2026)
 
 ---
 
