@@ -29,7 +29,7 @@
 
 | Payment | Eligibility | Amount (Fortnightly) | Key Info |
 |---------|-------------|-------------------|----------|
-| **JobSeeker Payment** | 22-Age Pension age, actively job seeking | $712.70+ | Main unemployment payment; disqualifying income limit $2,516 |
+| **JobSeeker Payment** | 22-Age Pension age, actively job seeking | $793.60+ | Main unemployment payment; disqualifying income limit $2,516 |
 | **Age Pension** | 67+ years old | $944.50+ (single) | Means tested; assets and income limits apply |
 | **Disability Support Pension (DSP)** | Permanent condition preventing work (2+ years) | $983.80+ | Permanent work incapacity required |
 | **Carer Payment** | Main carer of severely disabled/frail person | $983.80+ | Must be unable to work due to caring duties |
