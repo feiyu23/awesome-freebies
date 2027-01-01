@@ -290,6 +290,9 @@
 - **Child Dental Benefits Schedule** - Free dental for eligible children
 - **Continence Aids Payment Scheme** - Support for continence needs
 - **Bulk Billing** - Medicare rebate directly to doctor (no out-of-pocket)
+- **Medicare Urgent Care Clinics (137 Walk-In Locations)** - Free bulk-billed urgent medical care across all states and territories, open extended hours with no appointment or referral needed (`1800MEDICARE` / `1800 633 422`)
+
+**🔗 Access Points**: [health.gov.au - Find a Medicare Urgent Care Clinic](https://www.health.gov.au/find-a-medicare-urgent-care-clinic) | [Free Bulk-Billed Care & 2027 Medicare Safety Net Guide](https://healthcovercompare.com.au/free-bulk-billed-care-australia/)
 
 ---
 
